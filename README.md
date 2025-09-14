@@ -24,7 +24,5 @@ To install pickle in your system, use command
 To run the project in your system, type command in your command prompt or terminal
 >> python app.py
 
-<p>
-    <img src="screenshots/Capture.PNG"/>
-</p>
-       
+
+<img width="1920" height="1033" alt="Capture" src="https://github.com/user-attachments/assets/35d9c160-e49d-44d3-8678-8dc075e707b5" />
